@@ -1,4 +1,4 @@
-> *Base on [Starship v0.58.0 (2021-09-21)](https://github.com/starship/starship/releases/tag/v0.58.0).*
+> *Base on [Starship v1.0.0 (2021-11-09)](https://github.com/starship/starship/releases/tag/v1.0.0).*
 
 ## Basic
 
@@ -77,6 +77,7 @@ DIYship:
 |          [OCaml](https://starship.rs/config/#ocaml)          | `#TODO`      |
 |           [Perl](https://starship.rs/config/#perl)           | `#TODO`      |
 |            [PHP](https://starship.rs/config/#php)            | `#TODO`      |
+|         [Pulumi](https://starship.rs/config/#pulumi)         | `#TODO`      |
 |     [PureScript](https://starship.rs/config/#purescript)     | `#TODO`      |
 |         [Python](https://starship.rs/config/#python)         | `#TODO`      |
 |              [R](https://starship.rs/config/#r)              | `#TODO`      |
