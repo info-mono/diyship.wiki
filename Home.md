@@ -2,10 +2,9 @@
 
 ## Basic
 
-[Custom commands](https://starship.rs/config/#custom-commands)
-
 | Module                                                                   | Shell script              |
 | ------------------------------------------------------------------------ | ------------------------- |
+| [Custom commands](https://starship.rs/config/#custom-commands)           | _Custom commands_         |
 | [Directory](https://starship.rs/config/#directory)                       | `printf "$PWD"`           |
 | [Environment Variable](https://starship.rs/config/#environment-variable) | `printf "$some_variable"` |
 | [Line Break](https://starship.rs/config/#line-break)                     | `printf "\n"`             |
@@ -18,13 +17,13 @@
 
 DIYship:
 
-| Module                                                           |
-| ---------------------------------------------------------------- |
-| [Character](https://starship.rs/config/#character)               |
-| [Command Duration](https://starship.rs/config/#command-duration) |
-| [Jobs](https://starship.rs/config/#jobs)                         |
-| [Shell](https://starship.rs/config/#shell)                       |
-| [Status](https://starship.rs/config/#status)                     |
+| Module                                                           | Environment variable                     |
+| ---------------------------------------------------------------- | ---------------------------------------- |
+| [Character](https://starship.rs/config/#character)               | `$DIYSHIP_STATUS` and `$DIYSHIP_KEYMAP`  |
+| [Command Duration](https://starship.rs/config/#command-duration) | `$DIYSHIP_DURATION`                      |
+| [Jobs](https://starship.rs/config/#jobs)                         | `$DIYSHIP_JOBS`                          |
+| [Shell](https://starship.rs/config/#shell)                       | `$DIYSHIP_SHELL`                         |
+| [Status](https://starship.rs/config/#status)                     | `$DIYSHIP_STATUS`, `$DIYSHIP_PIPESTATUS` |
 
 > *Displaying command duration in shell script can be enhanced with [`ms2duration`](https://github.com/info-mono/ms2duration).*
 >
@@ -32,23 +31,23 @@ DIYship:
 
 ## System
 
-| Module                                                   | Shell script                                                                                            |
-| -------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
-| [Battery](https://starship.rs/config/#battery)           | `cat /sys/class/power_supply/BAT1/capacity` `cat /sys/class/power_supply/BAT1/status` (sometime `BAT0`) |
-| [Hostname](https://starship.rs/config/#hostname)         | `hostname`                                                                                              |
-| [Memory Usage](https://starship.rs/config/#memory-usage) | `cat /proc/meminfo`                                                                                     |
-| [Time](https://starship.rs/config/#time)                 | `date`                                                                                                  |
-| [Username](https://starship.rs/config/#username)         | `whoami` `printf "$USER"`                                                                               |
+| Module                                                   | Shell script                                                                                             |
+| -------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| [Battery](https://starship.rs/config/#battery)           | `cat /sys/class/power_supply/BAT1/capacity`, `cat /sys/class/power_supply/BAT1/status` (sometime `BAT0`) |
+| [Hostname](https://starship.rs/config/#hostname)         | `hostname`                                                                                               |
+| [Memory Usage](https://starship.rs/config/#memory-usage) | `cat /proc/meminfo`                                                                                      |
+| [Time](https://starship.rs/config/#time)                 | `date`                                                                                                   |
+| [Username](https://starship.rs/config/#username)         | `whoami`, `printf "$USER"`                                                                               |
 
 ## Git
 
-| Module                                                 | Shell script                                                         |
-| ------------------------------------------------------ | -------------------------------------------------------------------- |
-| [Git Branch](https://starship.rs/config/#git-branch)   | `git rev-parse --abbrev-ref HEAD`                                    |
-| [Git Commit](https://starship.rs/config/#git-commit)   | `git rev-parse --verify --short HEAD` and `git tag --points-at HEAD` |
-| [Git State](https://starship.rs/config/#git-state)     | `#TODO`                                                              |
-| [Git Metrics](https://starship.rs/config/#git-metrics) | `git diff --shortstat`                                               |
-| [Git Status](https://starship.rs/config/#git-status)   | `#TODO`                                                              |
+| Module                                                 | Shell script                                                      |
+| ------------------------------------------------------ | ----------------------------------------------------------------- |
+| [Git Branch](https://starship.rs/config/#git-branch)   | `git rev-parse --abbrev-ref HEAD`                                 |
+| [Git Commit](https://starship.rs/config/#git-commit)   | `git rev-parse --verify --short HEAD`, `git tag --points-at HEAD` |
+| [Git State](https://starship.rs/config/#git-state)     | `#TODO`                                                           |
+| [Git Metrics](https://starship.rs/config/#git-metrics) | `git diff --shortstat`                                            |
+| [Git Status](https://starship.rs/config/#git-status)   | `#TODO`                                                           |
 
 - https://github.com/starship/starship/discussions/1252#discussioncomment-58920
 - https://github.com/romkatv/powerlevel10k#what-do-different-symbols-in-git-status-mean
