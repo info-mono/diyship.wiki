@@ -55,39 +55,39 @@ DIYship:
 
 ## Version
 
-| Module                                                       | Shell script                                                  |
-| ------------------------------------------------------------ | ------------------------------------------------------------- |
-|          [CMake](https://starship.rs/config/#cmake)          | `cmake --version | head -n '1' | cut -d ' ' -f '3'`           |
-| [COBOL/GNUCOBOL](https://starship.rs/config/#cobol-gnucobol) | `#TODO`                                                       |
-|        [Crystal](https://starship.rs/config/#crystal)        | `#TODO`                                                       |
-|           [Dart](https://starship.rs/config/#dart)           | `#TODO`                                                       |
-|           [Deno](https://starship.rs/config/#deno)           | `#TODO`                                                       |
-|         [Elixir](https://starship.rs/config/#elixir)         | `#TODO`                                                       |
-|            [Elm](https://starship.rs/config/#elm)            | `#TODO`                                                       |
-|         [Erlang](https://starship.rs/config/#erlang)         | `#TODO`                                                       |
-|         [Golang](https://starship.rs/config/#golang)         | `#TODO`                                                       |
-|           [Helm](https://starship.rs/config/#helm)           | `#TODO`                                                       |
-|           [Java](https://starship.rs/config/#java)           | `#TODO`                                                       |
-|          [Julia](https://starship.rs/config/#julia)          | `#TODO`                                                       |
-|         [Kotlin](https://starship.rs/config/#kotlin)         | `#TODO`                                                       |
-|            [Lua](https://starship.rs/config/#lua)            | `#TODO`                                                       |
-|            [Nim](https://starship.rs/config/#nim)            | `#TODO`                                                       |
-|         [NodeJS](https://starship.rs/config/#node-js)        | `#TODO`                                                       |
-|          [OCaml](https://starship.rs/config/#ocaml)          | `#TODO`                                                       |
-|           [Perl](https://starship.rs/config/#perl)           | `#TODO`                                                       |
-|            [PHP](https://starship.rs/config/#php)            | `#TODO`                                                       |
-|         [Pulumi](https://starship.rs/config/#pulumi)         | `#TODO`                                                       |
-|     [PureScript](https://starship.rs/config/#purescript)     | `#TODO`                                                       |
-|         [Python](https://starship.rs/config/#python)         | python -c "import platform; print(platform.python_version())" |
-|              [R](https://starship.rs/config/#r)              | `#TODO`                                                       |
-|            [Red](https://starship.rs/config/#red)            | `#TODO`                                                       |
-|           [Ruby](https://starship.rs/config/#ruby)           | ruby -e "print RUBY_VERSION"                                  |
-|           [Rust](https://starship.rs/config/#rust)           | `#TODO`                                                       |
-|          [Scala](https://starship.rs/config/#scala)          | `#TODO`                                                       |
-|          [Swift](https://starship.rs/config/#swift)          | `#TODO`                                                       |
-|        [Vagrant](https://starship.rs/config/#vagrant)        | `#TODO`                                                       |
-|          [VLang](https://starship.rs/config/#vlang)          | `#TODO`                                                       |
-|            [Zig](https://starship.rs/config/#zig)            | `#TODO`                                                       |
+| Module                                                       | Shell script                                                    |
+| ------------------------------------------------------------ | --------------------------------------------------------------- |
+|          [CMake](https://starship.rs/config/#cmake)          | `cmake --version \| head -n '1' \| cut -d ' ' -f '3'`           |
+| [COBOL/GNUCOBOL](https://starship.rs/config/#cobol-gnucobol) | `#TODO`                                                         |
+|        [Crystal](https://starship.rs/config/#crystal)        | `#TODO`                                                         |
+|           [Dart](https://starship.rs/config/#dart)           | `#TODO`                                                         |
+|           [Deno](https://starship.rs/config/#deno)           | `#TODO`                                                         |
+|         [Elixir](https://starship.rs/config/#elixir)         | `#TODO`                                                         |
+|            [Elm](https://starship.rs/config/#elm)            | `#TODO`                                                         |
+|         [Erlang](https://starship.rs/config/#erlang)         | `#TODO`                                                         |
+|         [Golang](https://starship.rs/config/#golang)         | `#TODO`                                                         |
+|           [Helm](https://starship.rs/config/#helm)           | `#TODO`                                                         |
+|           [Java](https://starship.rs/config/#java)           | `#TODO`                                                         |
+|          [Julia](https://starship.rs/config/#julia)          | `#TODO`                                                         |
+|         [Kotlin](https://starship.rs/config/#kotlin)         | `#TODO`                                                         |
+|            [Lua](https://starship.rs/config/#lua)            | `#TODO`                                                         |
+|            [Nim](https://starship.rs/config/#nim)            | `#TODO`                                                         |
+|         [NodeJS](https://starship.rs/config/#node-js)        | `#TODO`                                                         |
+|          [OCaml](https://starship.rs/config/#ocaml)          | `#TODO`                                                         |
+|           [Perl](https://starship.rs/config/#perl)           | `#TODO`                                                         |
+|            [PHP](https://starship.rs/config/#php)            | `#TODO`                                                         |
+|         [Pulumi](https://starship.rs/config/#pulumi)         | `#TODO`                                                         |
+|     [PureScript](https://starship.rs/config/#purescript)     | `#TODO`                                                         |
+|         [Python](https://starship.rs/config/#python)         | `python -c "import platform; print(platform.python_version())"` |
+|              [R](https://starship.rs/config/#r)              | `#TODO`                                                         |
+|            [Red](https://starship.rs/config/#red)            | `#TODO`                                                         |
+|           [Ruby](https://starship.rs/config/#ruby)           | `ruby -e "print RUBY_VERSION"`                                  |
+|           [Rust](https://starship.rs/config/#rust)           | `#TODO`                                                         |
+|          [Scala](https://starship.rs/config/#scala)          | `#TODO`                                                         |
+|          [Swift](https://starship.rs/config/#swift)          | `#TODO`                                                         |
+|        [Vagrant](https://starship.rs/config/#vagrant)        | `#TODO`                                                         |
+|          [VLang](https://starship.rs/config/#vlang)          | `#TODO`                                                         |
+|            [Zig](https://starship.rs/config/#zig)            | `#TODO`                                                         |
 
 ## Other
 
