@@ -60,13 +60,13 @@ DIYship:
 |          [CMake](https://starship.rs/config/#cmake)          | `cmake --version \| head -n '1' \| cut -d ' ' -f '3'`                        |
 | [COBOL/GNUCOBOL](https://starship.rs/config/#cobol-gnucobol) | `#TODO`                                                                      |
 |        [Crystal](https://starship.rs/config/#crystal)        | `crystal version \| head -n '1' \| cut -d ' ' -f '2'`                        |
-|           [Dart](https://starship.rs/config/#dart)           | `#TODO`                                                                      |
-|           [Deno](https://starship.rs/config/#deno)           | `#TODO`                                                                      |
-|         [Elixir](https://starship.rs/config/#elixir)         | `#TODO`                                                                      |
-|            [Elm](https://starship.rs/config/#elm)            | `#TODO`                                                                      |
-|         [Erlang](https://starship.rs/config/#erlang)         | `#TODO`                                                                      |
+|           [Dart](https://starship.rs/config/#dart)           | `dart --version 2>&1 \| cut -d ' ' -f '4'`                                   |
+|           [Deno](https://starship.rs/config/#deno)           | `deno eval 'console.log(Deno.version.deno)'`                                 |
+|         [Elixir](https://starship.rs/config/#elixir)         | `elixir -e 'IO.write System.version'`                                        |
+|            [Elm](https://starship.rs/config/#elm)            | `elm --version`                                                              |
+|         [Erlang](https://starship.rs/config/#erlang)         | `erl -noshell -eval 'io:format(erlang:system_info(otp_release)), halt().'`   |
 |         [Golang](https://starship.rs/config/#golang)         | `go version \| tr -dc ' .[:digit:]' \| cut -d ' ' -f '3'`                    |
-|           [Helm](https://starship.rs/config/#helm)           | `#TODO`                                                                      |
+|           [Helm](https://starship.rs/config/#helm)           | `helm version '--template={{.Version}}' \| tr -d 'v'`                        |
 |           [Java](https://starship.rs/config/#java)           | `java -version 2>&1 \| head -n '1' \| cut -d '"' -f '2' \| sed -e 's/_.*//'` |
 |          [Julia](https://starship.rs/config/#julia)          | `#TODO`                                                                      |
 |         [Kotlin](https://starship.rs/config/#kotlin)         | `#TODO`                                                                      |
