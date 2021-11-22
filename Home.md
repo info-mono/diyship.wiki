@@ -1,6 +1,16 @@
-> _Base on [Starship v1.0.0 (2021-11-09)](https://github.com/starship/starship/releases/tag/v1.0.0)._
+<h1 align="center">Starship copycat</h1>
+<p align="center">Quick guide on recreate Starship's modules</p>
 
-## Basic
+## 💡 About
+
+This guide will show you how to recreate any Starship's modules ordered by category.
+
+> _This guide is currently based on [Starship v1.0.0 (2021-11-09)](https://github.com/starship/starship/releases/tag/v1.0.0)._
+
+## 🔰 Basic
+
+Because nearly all programing languages have an ability to get environment variables and output string,
+you can recreate the following modules with your favorite programing language/shell:
 
 | Module                                                                   | Shell script              |
 | ------------------------------------------------------------------------ | ------------------------- |
@@ -8,14 +18,13 @@
 | [Directory](https://starship.rs/config/#directory)                       | `printf "$PWD"`           |
 | [Environment Variable](https://starship.rs/config/#environment-variable) | `printf "$some_variable"` |
 | [Line Break](https://starship.rs/config/#line-break)                     | `printf "\n"`             |
-| [Prompt](https://starship.rs/config/#prompt)                             | `printf "somestring"`     |
 | [SHLVL](https://starship.rs/config/#shlvl)                               | `printf "$SHLVL"`         |
 
 > _Displaying current directory in shell script can be enhanced with [`path_prettier`](https://github.com/NNBnh/path_prettier)._
 
-## Shell feature
+## 🐚 Shell specific features
 
-DIYship:
+You can utilize [DIYship](https://github.com/info-mono/diyship) exported environment variables to recreate the following modules:
 
 | Module                                                           | Environment variable                     |
 | ---------------------------------------------------------------- | ---------------------------------------- |
@@ -25,11 +34,9 @@ DIYship:
 | [Shell](https://starship.rs/config/#shell)                       | `$DIYSHIP_SHELL`                         |
 | [Status](https://starship.rs/config/#status)                     | `$DIYSHIP_STATUS`, `$DIYSHIP_PIPESTATUS` |
 
-> _Displaying command duration in shell script can be enhanced with [`ms2duration`](https://github.com/info-mono/ms2duration)._
+> _Displaying command duration and status in shell script can be enhanced with [`ms2duration`](https://github.com/info-mono/ms2duration) and [`status2signal`](https://github.com/info-mono/status2signal)._
 
-> _Displaying status in shell script can be enhanced with [`status2signal`](https://github.com/info-mono/status2signal)._
-
-## System
+## 🖥️️ System informations
 
 | Module                                                   | Shell script                                                                                             |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
@@ -39,21 +46,17 @@ DIYship:
 | [Time](https://starship.rs/config/#time)                 | `date`                                                                                                   |
 | [Username](https://starship.rs/config/#username)         | `whoami`, `printf "$USER"`                                                                               |
 
-## Git
+## 🔶 Git informations
 
-| Module                                                 | Shell script                                                      |
-| ------------------------------------------------------ | ----------------------------------------------------------------- |
-| [Git Branch](https://starship.rs/config/#git-branch)   | `git rev-parse --abbrev-ref HEAD`                                 |
-| [Git Commit](https://starship.rs/config/#git-commit)   | `git rev-parse --verify --short HEAD`, `git tag --points-at HEAD` |
-| [Git State](https://starship.rs/config/#git-state)     | _#TODO_                                                           |
-| [Git Metrics](https://starship.rs/config/#git-metrics) | `git diff --shortstat`                                            |
-| [Git Status](https://starship.rs/config/#git-status)   | _#TODO_                                                           |
+| Module                                                 | Shell script                                                                                                                  |
+| ------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
+| [Git Branch](https://starship.rs/config/#git-branch)   | `git rev-parse --abbrev-ref HEAD`                                                                                             |
+| [Git Commit](https://starship.rs/config/#git-commit)   | `git rev-parse --verify --short HEAD`, `git tag --points-at HEAD`                                                             |
+| [Git State](https://starship.rs/config/#git-state)     | _#TODO_                                                                                                                       |
+| [Git Metrics](https://starship.rs/config/#git-metrics) | `git diff --shortstat`                                                                                                        |
+| [Git Status](https://starship.rs/config/#git-status)   | `git status --porcelain -b 2> /dev/null` [...](https://github.com/starship/starship/discussions/1252#discussioncomment-58920) |
 
-- https://github.com/starship/starship/discussions/1252#discussioncomment-58920
-- https://github.com/romkatv/powerlevel10k#what-do-different-symbols-in-git-status-mean
-- https://github.com/NNBnh/dots/blob/9f8139add78b159552b0ef3bab9b3e8aceaf62d6/home/.config/starship.toml#L78-L89
-
-## Version
+## 🇻 Programs version
 
 | Module                                                       | Shell script                                                                 |
 | ------------------------------------------------------------ | ---------------------------------------------------------------------------- |
@@ -89,7 +92,7 @@ DIYship:
 |          [VLang](https://starship.rs/config/#vlang)          | `v version \| cut -d ' ' -f '2'`                                             |
 |            [Zig](https://starship.rs/config/#zig)            | `zig version`                                                                |
 
-## Other
+## 🎲 Other
 
 | Module                                                                   | Shell script                  |
 | ------------------------------------------------------------------------ | ----------------------------- |
