@@ -58,6 +58,8 @@ You can utilize [DIYship](https://github.com/info-mono/diyship) exported environ
 
 ## 🇻 Programs version
 
+> _Check out [asdf](https://asdf-vm.com) for manage multiple runtime versions._
+
 | Module                                                       | Shell script                                                                 |
 | ------------------------------------------------------------ | ---------------------------------------------------------------------------- |
 |          [CMake](https://starship.rs/config/#cmake)          | `cmake --version \| head -n '1' \| cut -d ' ' -f '3'`                        |
