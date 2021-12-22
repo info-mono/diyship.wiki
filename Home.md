@@ -99,6 +99,7 @@ You can utilize [DIYship](https://github.com/info-mono/diyship) exported environ
 | Module                                                                   | Shell script                  |
 | ------------------------------------------------------------------------ | ----------------------------- |
 | [AWS](https://starship.rs/config/#aws)                                   | _#TODO_                       |
+| [Azure](https://starship.rs/config/#azure)                               | _#TODO_                       |
 | [Conda](https://starship.rs/config/#conda)                               | `printf "$CONDA_DEFAULT_ENV"` |
 | [Docker Context](https://starship.rs/config/#docker-context)             | _#TODO_                       |
 | [Dotnet](https://starship.rs/config/#dotnet)                             | _#TODO_                       |
@@ -109,5 +110,6 @@ You can utilize [DIYship](https://github.com/info-mono/diyship) exported environ
 | [OpenStack](https://starship.rs/config/#openstack)                       | _#TODO_                       |
 | [Package Version](https://starship.rs/config/#package-version)           | _#TODO_                       |
 | [Singularity](https://starship.rs/config/#singularity)                   | _#TODO_                       |
+| [Sudo](https://starship.rs/config/#sudo)                                 | _#TODO_                       |
 | [Terraform](https://starship.rs/config/#terraform)                       | _#TODO_                       |
 | [VCSH](https://starship.rs/config/#vcsh)                                 | _#TODO_                       |
