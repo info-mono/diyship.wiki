@@ -46,6 +46,8 @@ You can utilize [DIYship](https://github.com/info-mono/diyship) exported environ
 | [Time](https://starship.rs/config/#time)                 | `date`                                                                                                   |
 | [Username](https://starship.rs/config/#username)         | `whoami`, `printf "$USER"`                                                                               |
 
+> _Displaying battery level in shell script can be enhanced with [`battery-level-cli`](https://github.com/gillstrom/battery-level-cli)._
+
 ## 🔶 Git informations
 
 | Module                                                 | Shell script                                                                                                                  |
